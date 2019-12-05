@@ -1,5 +1,3 @@
-## Unreleased
-
 ## 2.23.2 (August 05, 2019)
 
 * Catch exceptions when fetching most recent location.
