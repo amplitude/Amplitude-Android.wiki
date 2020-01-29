@@ -1,3 +1,7 @@
+## 2.24.1 (January 28, 2020)
+
+* Fix the issue that `version` property shows old version.
+
 ## 2.24.0 (January 28, 2020)
 
 * Now you can enable or disable COPPA (Children's Online Privacy Protection Act) restrictions on ADID, city, IP address and location tracking. `AmplitudeClient#enableCoppaControl()` and `AmplitudeClient#disableCoppaControl()`
