@@ -1,3 +1,7 @@
+## 2.24.2 (February 5, 2020)
+
+* Now you can set auth token! Use `AmplitudeClient#setBearerToken(String token)` please!
+
 ## 2.24.1 (January 28, 2020)
 
 * Fix the issue that `version` property shows old version.
