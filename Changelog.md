@@ -1,3 +1,7 @@
+## 2.25.0 (Apr 3, 2020)
+
+* Remove the declaration of location related permissions in manifest file.
+
 ## 2.25.0 (Mar 17, 2020)
 
 * Added APIs to `AmplitudeClient` to let users set library name and version. This should be only used when you develop your own library which wraps Amplitude Android SDK.
