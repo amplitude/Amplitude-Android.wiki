@@ -1,4 +1,8 @@
-## 2.25.0 (Apr 3, 2020)
+## 2.25.2 (May 13, 2020)
+
+* Add 3 APIs to `AmplitudePlugin` (`uploadEvents`, `useAdvertisingIdForDeviceId`, `setDeviceId`)
+
+## 2.25.1 (Apr 3, 2020)
 
 * Remove the declaration of location related permissions in manifest file.
 
