@@ -1,3 +1,7 @@
+## 2.26.0 (Jun 2, 2020)
+
+* Remove ComodoRSA certificate for SSL pinning.
+
 ## 2.25.2 (May 13, 2020)
 
 * Add 3 APIs to `AmplitudePlugin` (`uploadEvents`, `useAdvertisingIdForDeviceId`, `setDeviceId`)
