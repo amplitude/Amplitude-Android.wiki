@@ -1,3 +1,7 @@
+## 2.26.1 (Jun 15, 2020)
+
+* Fix the incorrect behavior of `disableLocationListening`. If you want to disable location listening over LocationManager. Please call called before initialization.
+
 ## 2.26.0 (Jun 2, 2020)
 
 * Remove ComodoRSA certificate for SSL pinning.
