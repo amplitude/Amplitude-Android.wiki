@@ -1,3 +1,8 @@
+## 2.27.0 (Jul 14, 2020)
+
+* Added setServerUrl to `AmplitudePlugin` to enable it for Unity SDK too.
+* Fix an issue during location fetching.
+
 ## 2.26.1 (Jun 15, 2020)
 
 * Fix the incorrect behavior of `disableLocationListening`. If you want to disable location listening over LocationManager. Please call called before initialization.
