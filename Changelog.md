@@ -1,3 +1,10 @@
+## 2.28.0 (Aug 10, 2020)
+
+* Introducing useDynamicConfig flag!! Turning this flag on will find the best server url automatically based on users' geo location.
+* Note 1. If you have your own proxy server and use setServerUrl API, please leave this OFF.
+* Note 2. If you have users in China Mainland, we suggest you turn this on.
+* Note 3. By default, this feature is OFF. So you need to explicitly set it to ON to use it.
+
 ## 2.27.0 (Jul 14, 2020)
 
 * Added setServerUrl to `AmplitudePlugin` to enable it for Unity SDK too.
