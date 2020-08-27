@@ -1,3 +1,6 @@
+## 2.28.1 (Aug 26, 2020)
+* Add `setOffline` in plugin for Unity Plugin to use.
+
 ## 2.28.0 (Aug 10, 2020)
 
 * Introducing useDynamicConfig flag!! Turning this flag on will find the best server url automatically based on users' geo location.
