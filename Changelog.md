@@ -1,3 +1,6 @@
+## 2.28.2 (Sep 13, 2020)
+* Add `setMinTimeBetweenSessionsMillis` in plugin for Unity Plugin to use.
+
 ## 2.28.1 (Aug 26, 2020)
 * Add `setOffline` in plugin for Unity Plugin to use.
 
